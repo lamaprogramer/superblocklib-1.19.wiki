@@ -1,1 +1,2 @@
-Welcome to the superblocklib-1.19 wiki!
+Welcome to the SuperBlockLib wiki! Here you'll find information on how to use this library.
+
